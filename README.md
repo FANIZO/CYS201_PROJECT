@@ -8,6 +8,28 @@ The application provides a graphical user interface for encrypting and decryptin
 
 ---
 
+## Screenshots
+
+### Main Interface
+
+The main interface provides access to key management, IV generation, encryption and decryption workflows, internal Grain state monitoring, and recovered plaintext output.
+
+![Main Interface](screenshots/main-interface.png)
+
+### Encryption and Decryption Workflow
+
+Example of encrypting plaintext using a generated Grain key and IV, including the resulting ciphertext and internal NFSR/LFSR states.
+
+![Encryption Workflow](screenshots/encryption-workflow.png)
+
+### Key Management
+
+The key management interface provides functionality for generating a Grain secret key, protecting it with a password, supplying Associated Data, and saving or loading the protected key.
+
+![Key Management](screenshots/key-management.png)
+
+---
+
 ## Overview
 
 The project is divided into three main areas:
